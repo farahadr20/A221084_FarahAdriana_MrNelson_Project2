@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">A221084_FarahAdriana_MrNelson_Project2</string>
+    <string name="add_new_usage">Add New Usage</string>
+    <string name="appliance_usage">Appliance Usage:</string>
+    <string name="appliance">Appliance</string>
+    <string name="enter_hour_used">Enter Hour Used</string>
+    <string name="select_date">Select Date</string>
+    <string name="hour_used">Hour Used</string>
+    <string name="my_appliances">My Appliances</string>
+    <string name="logo">EnergyBuddy</string>
+    <string name="tips_title">Energy Saving Tips</string>
+</resources>

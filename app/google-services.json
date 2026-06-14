@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "468449506656",
+    "project_id": "energybuddy-848d0",
+    "storage_bucket": "energybuddy-848d0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:468449506656:android:7a90b334fc84b365269a05",
+        "android_client_info": {
+          "package_name": "com.example.a221084_farahadriana_mrnelson_project2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAk0pdJ9imkcilDFK2myav2ojN7b78fpGA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

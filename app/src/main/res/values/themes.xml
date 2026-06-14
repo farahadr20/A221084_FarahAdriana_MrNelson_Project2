@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.A221084_FarahAdriana_MrNelson_Project2" parent="android:Theme.Material.Light.NoActionBar" />
+    <style name="ThemeOverlay.App.DatePicker" parent="android:Theme.Material.Light.Dialog">
+        <item name="android:colorPrimary">#1D2FA6</item>
+        <item name="android:colorAccent">#1D2FA6</item>
+        <item name="android:colorBackground">#FBF8FF</item>
+        <item name="android:textColorPrimary">#1A1B22</item>
+    </style>
+</resources>
